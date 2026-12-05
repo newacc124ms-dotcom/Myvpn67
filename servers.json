@@ -1,0 +1,26 @@
+{
+  "Version": "1.1",
+  "ReleaseNotes": "update new",
+  "Group": "Owner Servers",
+  "Locked": true,
+  "Servers": [
+    {
+      "name": "Dtac nopro",
+      "cc": "SG",
+      "config": "vless:\/\/d3ed91d3-d313-4b8d-b571-b9cfda1bfc59@www.speedtest.net:8080?path=%2F&security=none&encryption=none&host=tsawm.lawtaung.site&type=ws#Cloudflare%201Tb"
+    },
+    {
+      "name": "SSH d2vv7rl5pjs5u1.cloudfront.net",
+      "config": {
+        "mode": "ssh",
+        "host": "d2vv7rl5pjs5u1.cloudfront.net",
+        "port": "22",
+        "user": "boostvpn66",
+        "password": "boostvpn66",
+        "proxy_host": "app-jaidee.dtac.co.th",
+        "proxy_port": "80",
+        "payload": "GET \/ HTTP\/1.1[crlf]Host: dtacapp-api.dtac.co.th[crlf][crlf]PURGE \/ HTTP\/1.1[crlf]Host: dtacapp-api.dtac.co.th[crlf][crlf]GET \/logout HTTP\/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf]User-Agent: [ua][crlf][crlf]"
+      }
+    }
+  ]
+}
