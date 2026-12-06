@@ -1,6 +1,6 @@
 {
-  "Version": "1.1",
-  "ReleaseNotes": "update new",
+  "Version": "1.2",
+  "ReleaseNotes": "update new \nserver အသစ်များထည့်ထားပါတယ်",
   "Group": "Owner Servers",
   "Locked": true,
   "Servers": [
@@ -10,7 +10,8 @@
       "config": "vless:\/\/d3ed91d3-d313-4b8d-b571-b9cfda1bfc59@www.speedtest.net:8080?path=%2F&security=none&encryption=none&host=tsawm.lawtaung.site&type=ws#Cloudflare%201Tb"
     },
     {
-      "name": "SSH d2vv7rl5pjs5u1.cloudfront.net",
+      "name": "Dtac nopro",
+      "cc": "SG",
       "config": {
         "mode": "ssh",
         "host": "d2vv7rl5pjs5u1.cloudfront.net",
